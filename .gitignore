@@ -1,0 +1,97 @@
+# -------------------------------
+# 🧠 Python & Environment
+# -------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environment
+venv/
+.env/
+.venv/
+env/
+ENV/
+*.env
+
+# Jupyter / Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# -------------------------------
+# 🧰 Build & Distribution
+# -------------------------------
+build/
+dist/
+*.egg-info/
+*.spec
+
+# -------------------------------
+# 🗃️ Data & Cache
+# -------------------------------
+data/
+*.json
+*.csv
+*.sqlite
+*.db
+*.cache
+cache/
+__cache__/
+
+# Cached API results (temporary)
+app/dataFetcher/__pycache__/
+app/dataFetcher/cache/
+frontend/__pycache__/
+
+# -------------------------------
+# 🧪 Tests & Coverage
+# -------------------------------
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+htmlcov/
+
+# -------------------------------
+# 🧠 IDE & Editor Files
+# -------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -------------------------------
+# 🧱 OS-Specific
+# -------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------
+# 🚀 Streamlit / Logs
+# -------------------------------
+.streamlit/
+*.log
+*.pid
+frontend/__pycache__/
+
+# -------------------------------
+# 🔑 Security
+# -------------------------------
+# Environment and secret keys
+.env
+*.key
+*.pem
+
+# -------------------------------
+# 🐳 Docker (if used later)
+# -------------------------------
+docker-compose.override.yml
+*.dockerfile
+*.tar
